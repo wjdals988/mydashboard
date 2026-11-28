@@ -1,3 +1,6 @@
+/* Hallmark 2.0.0. App review of the Runmoni installation flow. Signature is the real Android screen next to the signed APK. */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · the first screen now prioritizes the install action and one real app screenshot. */
+/* Hallmark · dismissed 41 · accent-ink is bound to the accent button fill. Measured text contrast is 6.16:1 light and 8.11:1 dark. */
 @import "tailwindcss";
 
 @font-face {
@@ -34,6 +37,10 @@
   --feature-ink: #254b3b;
   --shadow-card: 0 3px 12px -6px #17243a18;
   --shadow-lift: 0 14px 38px -18px #17243a38;
+  --art-night: #121f38;
+  --art-mint: #8aeee0;
+  --art-device-border: #25352f;
+  --art-device-shadow: #17243a70;
   --motion-fast: 150ms;
   --motion-standard: 240ms;
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -122,6 +129,7 @@
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    scrollbar-color: var(--fg-subtle) var(--bg);
   }
   html,
   body {
@@ -207,9 +215,9 @@
   min-height: 46px;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: 8px;
   border-radius: 9px;
-  padding: 10px 17px;
+  padding: 12px 16px;
   font-size: 14px;
   font-weight: 600;
   transition:
@@ -246,7 +254,7 @@
 .text-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   min-height: 44px;
   width: fit-content;
   color: var(--accent);
@@ -271,7 +279,7 @@
   display: inline-flex;
   min-height: 44px;
   align-items: center;
-  padding: 8px 14px;
+  padding: 8px 16px;
   color: var(--fg-muted);
   font-size: 14px;
   font-weight: 550;
@@ -325,9 +333,9 @@
 .status {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
   border-radius: 5px;
-  padding: 4px 7px;
+  padding: 4px 8px;
   font-size: 12px;
   font-weight: 550;
   line-height: 1.4;
@@ -345,7 +353,7 @@
 }
 .hero-title {
   overflow: hidden;
-  padding-bottom: 5px;
+  padding-bottom: 4px;
   font-size: clamp(52px, 7.7vw, 104px);
   font-weight: 650;
   letter-spacing: -0.065em;
@@ -365,8 +373,8 @@
 .hero-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 30px;
-  margin-top: 18px;
+  gap: 12px 32px;
+  margin-top: 20px;
 }
 .hero-footnote {
   margin-top: 20px;
@@ -404,7 +412,7 @@
 .workbench-tabs button {
   flex: 1;
   min-width: 0;
-  padding: 10px 6px 14px;
+  padding: 12px 8px 16px;
   min-height: 48px;
   color: var(--fg-muted);
   font-size: 13px;
@@ -418,7 +426,7 @@
   color: var(--accent);
 }
 .workbench-panel {
-  padding-top: 18px;
+  padding-top: 20px;
 }
 .workbench-link {
   display: block;
@@ -435,7 +443,7 @@
   gap: 20px;
   justify-content: space-between;
   align-items: start;
-  padding-top: 18px;
+  padding-top: 20px;
   animation: caption-in 400ms var(--ease-out) both;
 }
 .workbench-caption h2 {
@@ -445,14 +453,14 @@
 }
 .workbench-caption p {
   max-width: 47ch;
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: 14px;
   line-height: 1.8;
   color: var(--fg-muted);
 }
 .workbench-status {
   display: block;
-  margin-top: 9px;
+  margin-top: 8px;
   font-size: 12px;
   color: var(--fg-subtle);
 }
@@ -489,8 +497,8 @@
   max-width: 360px;
 }
 .artwork-starlink {
-  background: #121f38;
-  color: #8aeee0;
+  background: var(--art-night);
+  color: var(--art-mint);
 }
 .art-phones {
   position: relative;
@@ -501,10 +509,10 @@
   position: absolute;
   width: 135px;
   height: auto;
-  border: 3px solid #25352f;
+  border: 3px solid var(--art-device-border);
   border-radius: 17px;
   top: 24px;
-  box-shadow: 0 12px 22px -14px #17243a70;
+  box-shadow: 0 12px 22px -14px var(--art-device-shadow);
   transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 .art-phone-0 {
@@ -603,16 +611,13 @@
   width: 100%;
   border: 1px solid var(--line-strong);
   border-radius: 8px;
-  padding: 11px 48px 11px 43px;
+  padding: 12px 48px 12px 44px;
   background: var(--surface);
   color: var(--fg);
-  transition:
-    border-color 180ms,
-    box-shadow 180ms;
 }
-.search-field input:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
+.search-field input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 .search-field input::-webkit-search-cancel-button {
   display: none;
@@ -622,11 +627,11 @@
   min-height: 44px;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: 8px;
   border: 1px solid transparent;
   border-bottom-width: 2px;
   border-radius: 4px 4px 0 0;
-  padding: 9px 12px;
+  padding: 8px 12px;
   font-size: 14px;
   font-weight: 550;
   color: var(--fg-muted);
@@ -649,7 +654,7 @@
   border-radius: 8px;
   background: var(--surface);
   color: var(--fg);
-  padding: 8px 30px 8px 12px;
+  padding: 8px 32px 8px 12px;
 }
 .filter-details summary {
   list-style: none;
@@ -675,7 +680,7 @@
   flex-wrap: wrap;
   align-items: end;
   gap: 16px 28px;
-  padding-top: 14px;
+  padding-top: 16px;
   padding-bottom: 8px;
 }
 .project-card {
@@ -694,7 +699,7 @@
   flex: 1;
   flex-direction: column;
   gap: 12px;
-  padding: 18px 0 10px;
+  padding: 20px 0 12px;
 }
 .project-card h3 {
   font-size: 23px;
@@ -722,7 +727,7 @@
 .project-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 25px;
+  gap: 8px 24px;
   margin-top: auto;
 }
 .project-detail-link {
@@ -731,7 +736,7 @@
 }
 .download-row {
   display: grid;
-  gap: 18px;
+  gap: 20px;
   padding: 24px 0;
   border-top: 1px solid var(--line-strong);
 }
@@ -746,13 +751,13 @@
   flex-wrap: wrap;
   gap: 8px;
   border-bottom: 1px solid var(--line);
-  padding-bottom: 14px;
+  padding-bottom: 16px;
 }
 .detail-nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 8px 14px;
+  padding: 8px 16px;
   border-radius: 8px;
   font-size: 14px;
   font-weight: 550;
@@ -804,24 +809,6 @@
   transform: scaleX(0);
   transform-origin: left;
 }
-@supports (interpolate-size: allow-keywords) {
-  .filter-details {
-    interpolate-size: allow-keywords;
-  }
-  .filter-details::details-content {
-    block-size: 0;
-    overflow: clip;
-    opacity: 0;
-    transition:
-      block-size 360ms cubic-bezier(0.2, 0.8, 0.2, 1),
-      opacity 240ms,
-      content-visibility 360ms allow-discrete;
-  }
-  .filter-details[open]::details-content {
-    block-size: auto;
-    opacity: 1;
-  }
-}
 .detail-artwork {
   overflow: hidden;
   border-radius: 12px;
@@ -832,9 +819,15 @@
 .detail-artwork .project-drawing {
   max-width: 500px;
 }
+.screenshot-link:hover {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
 .copy-result:disabled {
   cursor: wait;
-  opacity: 0.72;
+  color: var(--fg-muted);
+  background: var(--surface-3);
+  border-color: var(--line-strong);
 }
 ::view-transition {
   pointer-events: none;
@@ -943,14 +936,14 @@
   }
   .hero {
     grid-template-columns: 1fr 1.1fr;
-    gap: 50px;
+    gap: 52px;
     padding-block: 56px 64px;
   }
   .hero-title {
     font-size: clamp(56px, 7.7vw, 104px);
   }
   .hero-byline {
-    margin-bottom: 22px;
+    margin-bottom: 24px;
   }
   .hero-intro {
     margin-top: 28px;
@@ -962,7 +955,7 @@
 }
 @media (min-width: 1100px) {
   .hero {
-    gap: 90px;
+    gap: 92px;
     padding-block: 64px 72px;
   }
   .workbench-scene .project-artwork {

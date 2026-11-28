@@ -411,7 +411,7 @@ function ApkBlock({ apk }: { apk: ProjectApk }) {
           </p>
           {apk.label !== "signed release APK" && (
             <p className="max-w-[60ch] text-sm leading-7 text-muted">
-              {apk.label} — 테스트용 배포입니다. 검증 상태와 아래 릴리스 정보를
+              {apk.label}입니다. 검증 상태와 아래 릴리스 정보를
               확인하고 설치해 주세요.
             </p>
           )}
