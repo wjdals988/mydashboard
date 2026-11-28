@@ -31,6 +31,16 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.14.0-dev",
+        "versionCode": 39,
+        "date": "2026.11.29",
+        "notes": [
+          "홈에서 출발 전 날씨를 확인하고 야외 집중 화면에서 남은 인터벌 시간을 크게 읽을 수 있습니다.",
+          "구간과 지도를 오가며, 공유 이미지나 사진 생성 오류 뒤에 해당 화면에서 다시 시도할 수 있습니다.",
+          "크루 탈퇴 확인과 채팅 전송 상태를 구분하고, 프로필·옷장·위젯의 상태와 조작을 정리했습니다."
+        ]
+      },
+      {
         "version": "0.13.0-dev",
         "versionCode": 38,
         "date": "2026.11.29",
@@ -355,37 +365,37 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.13.0-dev/runmoni-0.13.0-dev.apk",
-      "fileName": "runmoni-0.13.0-dev.apk",
-      "version": "0.13.0-dev",
-      "versionCode": 38,
-      "size": "176,566,624 bytes",
-      "sha256": "02fcd332467c00c5ad2bb15958140dfe08b9dac93948fc4dd7c1e8cfc65c490b",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.13.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.14.0-dev/runmoni-0.14.0-dev.apk",
+      "fileName": "runmoni-0.14.0-dev.apk",
+      "version": "0.14.0-dev",
+      "versionCode": 39,
+      "size": "176,599,392 bytes",
+      "sha256": "ea286ade698403cc20d97728300d8a9c02d794046d99b6aa9dd804c2d8954a8f",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.14.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "API 29 에뮬레이터에서 검토용 러닝으로 기본 글씨 크기의 야외 집중 화면, 다크 홈과 옷장 헤어를 촬영했습니다. 공개 APK는 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/2026-11-29-outdoor-and-review",
+    "screenshotsNote": "API 29 에뮬레이터에서 검토용 데이터로 야외 집중, 출발 전 날씨, 선택한 러닝 구간을 촬영했습니다. 공개 APK는 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/2026-11-29-five-design-review",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.13.0-dev/outdoor.png",
+        "src": "/reviews/runmoni/0.14.0-dev/outdoor.png",
         "alt": "실제 Android 앱 화면 · 야외 집중 · 인터벌과 GPS 상태",
         "caption": "야외 집중 · 인터벌과 GPS 상태",
         "width": 390,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.13.0-dev/home-dark.png",
-        "alt": "실제 Android 앱 화면 · 다크 테마 · 홈과 선택 탭",
-        "caption": "다크 테마 · 홈과 선택 탭",
-        "width": 390,
+        "src": "/reviews/runmoni/0.14.0-dev/home.png",
+        "alt": "실제 Android 앱 화면 · 홈 · 출발 조건과 러닝 준비",
+        "caption": "홈 · 출발 조건과 러닝 준비",
+        "width": 411,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.13.0-dev/closet.png",
-        "alt": "실제 Android 앱 화면 · 옷장 · 헤어 실루엣 고르기",
-        "caption": "옷장 · 헤어 실루엣 고르기",
-        "width": 411,
+        "src": "/reviews/runmoni/0.14.0-dev/split.png",
+        "alt": "실제 Android 앱 화면 · 러닝 결과 · 선택한 1km 구간과 경로",
+        "caption": "러닝 결과 · 선택한 1km 구간과 경로",
+        "width": 360,
         "height": 640
       }
     ]
