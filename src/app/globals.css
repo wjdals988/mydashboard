@@ -123,6 +123,10 @@
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
+  html,
+  body {
+    overflow-x: clip;
+  }
   body {
     min-height: 100dvh;
     margin: 0;
@@ -756,7 +760,7 @@
     background 180ms,
     color 180ms;
 }
-.detail-nav a:hover {
+.detail-nav a:is(:hover, :focus-visible) {
   background: var(--accent-soft);
   color: var(--accent);
 }
@@ -774,8 +778,14 @@
 .install-details summary::-webkit-details-marker {
   display: none;
 }
+.install-details summary:focus-visible {
+  outline-offset: -4px;
+}
+.install-details summary:hover {
+  background: var(--surface-2);
+}
 .install-details summary svg {
-  transition: transform 300ms var(--ease-out);
+  transition: transform var(--motion-fast) var(--ease-out);
 }
 .install-details[open] summary svg {
   transform: rotate(180deg);
@@ -795,12 +805,10 @@
   transform-origin: left;
 }
 @supports (interpolate-size: allow-keywords) {
-  .filter-details,
-  .install-details {
+  .filter-details {
     interpolate-size: allow-keywords;
   }
-  .filter-details::details-content,
-  .install-details::details-content {
+  .filter-details::details-content {
     block-size: 0;
     overflow: clip;
     opacity: 0;
@@ -809,8 +817,7 @@
       opacity 240ms,
       content-visibility 360ms allow-discrete;
   }
-  .filter-details[open]::details-content,
-  .install-details[open]::details-content {
+  .filter-details[open]::details-content {
     block-size: auto;
     opacity: 1;
   }
@@ -825,11 +832,9 @@
 .detail-artwork .project-drawing {
   max-width: 500px;
 }
-.screenshot-link img {
-  transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-.screenshot-link:is(:hover, :focus-visible) img {
-  transform: scale(1.018);
+.copy-result:disabled {
+  cursor: wait;
+  opacity: 0.72;
 }
 ::view-transition {
   pointer-events: none;
@@ -980,8 +985,7 @@
     animation: none !important;
     transition: none !important;
   }
-  [data-tilt],
-  .screenshot-link img {
+  [data-tilt] {
     transform: none !important;
   }
   .art-phone-0,

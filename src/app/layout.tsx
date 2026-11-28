@@ -125,7 +125,7 @@ export default function RootLayout({
         </a>
         <SiteMotion />
         <SiteHeader />
-        <div id="main">{children}</div>
+        <div id="main" tabIndex={-1}>{children}</div>
         <SiteFooter />
       </body>
     </html>
