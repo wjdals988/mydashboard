@@ -10,7 +10,7 @@ export function CopyButton({
   value: string;
   label?: string;
 }) {
-  const [state, setState] = useState<"idle" | "copied" | "error">("idle");
+  const [state, setState] = useState<"idle" | "copying" | "copied" | "error">("idle");
   const timeout = useRef<ReturnType<typeof setTimeout> | null>(null);
   const request = useRef(0);
   useEffect(
@@ -23,6 +23,7 @@ export function CopyButton({
   async function copy() {
     const current = ++request.current;
     if (timeout.current) clearTimeout(timeout.current);
+    setState("copying");
     try {
       await navigator.clipboard.writeText(value);
       if (current !== request.current) return;
@@ -33,8 +34,8 @@ export function CopyButton({
     }
   }
   return (
-    <span className="inline-flex flex-wrap items-center gap-2">
-      <button className="button button-secondary" onClick={copy} type="button">
+    <span className="flex flex-col items-start gap-1">
+      <button className="button button-secondary copy-result" onClick={copy} type="button" disabled={state === "copying"}>
         {state === "copied" ? (
           <Check aria-hidden="true" size={16} />
         ) : (
@@ -42,12 +43,10 @@ export function CopyButton({
         )}
         {label}
       </button>
-      <span role="status" className="text-xs text-muted">
-        {state === "copied"
-          ? "복사했어요"
-          : state === "error"
-            ? "복사하지 못했어요. 해시를 직접 선택해 복사해 주세요."
-            : ""}
+      <span role="status" className="min-h-5 text-sm text-muted">
+        {state === "copying" && "복사 중…"}
+        {state === "copied" && "복사했어요"}
+        {state === "error" && "복사하지 못했어요. 해시를 직접 선택해 복사해 주세요."}
       </span>
     </span>
   );

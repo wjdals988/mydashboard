@@ -22,7 +22,6 @@ import {
   type ProjectReleaseNote,
   getProject,
   projects,
-  statusDot,
   statusTone,
 } from "@/lib/projects";
 
@@ -77,7 +76,13 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   const others = projects
     .filter((item) => item.slug !== project.slug)
     .slice(0, 3);
-  const cover = project.screenshots?.[0];
+  const [cover, ...gallery] = project.screenshots ?? [];
+  const showGallery = !!cover && !!(gallery.length || project.screenshotsNote || project.screenshotsReviewUrl);
+  const updatedDate = project.updatedAt.replaceAll(".", "-");
+  const timestamp = Date.parse(updatedDate);
+  const updatedLabel = Number.isFinite(timestamp)
+    ? new Intl.DateTimeFormat("ko-KR", { dateStyle: "medium", timeZone: "UTC" }).format(timestamp)
+    : project.updatedAt;
 
   return (
     <main className="shell py-8 md:py-12">
@@ -93,18 +98,15 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           >
             <CatalogReturnLink />
           </Suspense>
-          <span className="num font-mono text-xs text-subtle">
-            최근 업데이트 {project.updatedAt}
-          </span>
+          <time className="num text-xs text-subtle" dateTime={Number.isFinite(timestamp) ? updatedDate : undefined}>
+            최근 업데이트 {updatedLabel}
+          </time>
         </div>
 
-        <section className="grid gap-10 lg:grid-cols-[1fr_0.95fr] lg:items-start">
-          <div className="space-y-6">
+        <section className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.95fr)] lg:items-start">
+          <div className="min-w-0 space-y-6">
             <div className="flex flex-wrap items-center gap-2.5">
               <span className={`status ${statusTone[project.status]}`}>
-                <span
-                  className={`size-1.5 rounded-full ${statusDot[project.status]}`}
-                />
                 {project.statusLabel}
               </span>
               <span className="inline-flex items-center gap-1.5 text-[13px] text-subtle">
@@ -117,21 +119,10 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
             </div>
 
             <div className="space-y-4">
-              <h1 className="detail-heading">{project.title}</h1>
+              <h1 className="detail-heading" translate="no">{project.title}</h1>
               <p className="max-w-[56ch] text-base leading-8 text-muted md:text-lg md:leading-9">
-                {project.description}
+                {project.apk ? project.summary : project.description}
               </p>
-            </div>
-
-            <div className="flex flex-wrap gap-1.5">
-              {project.tags.map((tag) => (
-                <span
-                  className="rounded-md bg-surface-2 px-2.5 py-1 text-[13px] text-muted"
-                  key={tag}
-                >
-                  {tag}
-                </span>
-              ))}
             </div>
 
             <div className="flex flex-wrap items-center gap-2.5">
@@ -169,6 +160,14 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                   <ExternalLink aria-hidden="true" size={15} />
                 </a>
               )}
+            </div>
+
+            <div className="flex flex-wrap gap-1.5">
+              {project.tags.map((tag) => (
+                <span className="rounded-md bg-surface-2 px-2.5 py-1 text-[13px] text-muted" key={tag} translate="no">
+                  {tag}
+                </span>
+              ))}
             </div>
           </div>
 
@@ -212,7 +211,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
         <nav className="detail-nav" aria-label="프로젝트 상세 메뉴">
           <a href="#features">기능과 개발 상태</a>
-          {project.screenshots && project.screenshots.length > 0 && (
+          {showGallery && (
             <a href="#app-screenshots-heading">앱 화면</a>
           )}
           {project.apk && <a href="#download">설치 안내</a>}
@@ -221,7 +220,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           )}
         </nav>
 
-        {project.screenshots && project.screenshots.length > 0 && (
+        {showGallery && (
           <section
             className="space-y-5"
             aria-labelledby="app-screenshots-heading"
@@ -238,8 +237,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                   "앱 검토 화면입니다. 화면을 선택하면 원본을 볼 수 있습니다."}
               </p>
             </div>
-            <div className="grid grid-cols-1 gap-6 min-[480px]:grid-cols-2 lg:grid-cols-4">
-              {project.screenshots.map((shot) => (
+            {gallery.length > 0 && <div className="grid max-w-4xl gap-6 min-[480px]:grid-cols-2">
+              {gallery.map((shot) => (
                 <figure className="space-y-3" key={shot.src}>
                   <a
                     className="screenshot-link block overflow-hidden rounded-2xl border border-line bg-surface-2 p-3 focus-visible:outline-2 focus-visible:outline-offset-4"
@@ -262,7 +261,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                   </figcaption>
                 </figure>
               ))}
-            </div>
+            </div>}
             {project.screenshotsReviewUrl && (
               <a
                 className="inline-flex min-h-11 items-center gap-2 text-sm font-medium underline underline-offset-4"
@@ -270,29 +269,24 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 target="_blank"
                 rel="noreferrer"
               >
-                화면 개편 PR 보기 <ExternalLink aria-hidden="true" size={14} />
+                화면 검토 기록 보기 <ExternalLink aria-hidden="true" size={14} />
               </a>
             )}
           </section>
         )}
 
         <section
-          className="grid gap-5 lg:grid-cols-2"
+          className="space-y-5"
           id="features"
           aria-label="기능과 개발 상태"
         >
-          <DetailBlock
-            accent={project.accent}
-            items={project.highlights}
-            kind="done"
-            title="구현한 기능"
-          />
-          <DetailBlock
-            accent={project.accent}
-            items={project.nextSteps}
-            kind="todo"
-            title="남은 과제"
-          />
+          {project.apk && project.description !== project.summary && (
+            <p className="max-w-[66ch] text-base leading-8 text-muted">{project.description}</p>
+          )}
+          <div className="grid gap-5 lg:grid-cols-2">
+            <DetailBlock accent={project.accent} items={project.highlights} kind="done" title="구현한 기능" />
+            <DetailBlock accent={project.accent} items={project.nextSteps} kind="todo" title="남은 과제" />
+          </div>
         </section>
 
         {project.apk && <ApkBlock apk={project.apk} />}
@@ -417,7 +411,7 @@ function ApkBlock({ apk }: { apk: ProjectApk }) {
           </p>
           {apk.label !== "signed release APK" && (
             <p className="max-w-[60ch] text-sm leading-7 text-muted">
-              {apk.label} — 테스트용 배포입니다. 검증 상태와 아래 릴리스 정보를
+              {apk.label}입니다. 검증 상태와 아래 릴리스 정보를
               확인하고 설치해 주세요.
             </p>
           )}
@@ -448,7 +442,7 @@ function ApkBlock({ apk }: { apk: ProjectApk }) {
           <div className="grid gap-2 p-6 md:grid-cols-[120px_1fr] md:gap-4">
             <dt className="text-sm text-subtle">설치 파일</dt>
             <dd className="min-w-0 space-y-2 text-sm">
-              <code className="break-all">{apk.fileName}</code>
+              <code className="break-all" translate="no">{apk.fileName}</code>
               <p className="num text-muted">
                 빌드 {apk.versionCode} / {apk.label}
               </p>
@@ -456,8 +450,8 @@ function ApkBlock({ apk }: { apk: ProjectApk }) {
           </div>
           <div className="grid gap-2 p-6 md:grid-cols-[120px_1fr] md:items-center md:gap-4">
             <dt className="text-sm text-subtle">SHA-256</dt>
-            <dd className="flex flex-wrap items-center gap-2.5">
-              <code className="min-w-0 flex-1 break-all rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs text-muted">
+            <dd className="min-w-0 space-y-3">
+              <code className="block break-all rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs text-muted" translate="no">
                 {apk.sha256}
               </code>
               <CopyButton label="해시 복사" value={apk.sha256} />
@@ -467,24 +461,20 @@ function ApkBlock({ apk }: { apk: ProjectApk }) {
             <dt className="text-sm text-subtle">릴리스</dt>
             <dd>
               <a
-                className="inline-flex items-center gap-1.5 break-all font-mono text-xs text-accent underline-offset-4 hover:underline"
+                className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-accent underline underline-offset-4"
                 href={apk.releaseUrl}
                 rel="noreferrer"
                 target="_blank"
               >
-                {apk.releaseUrl}
+                GitHub에서 릴리스 보기
                 <ExternalLink aria-hidden="true" size={13} />
               </a>
             </dd>
           </div>
           <div className="grid gap-2 p-6 md:grid-cols-[120px_1fr] md:gap-4">
-            <dt className="text-sm text-subtle">설치 확인</dt>
+            <dt className="text-sm text-subtle">검증 명령</dt>
             <dd className="space-y-2 text-sm leading-6 text-muted">
-              <p>
-                Play Store를 거치지 않는 파일이라 설치 시 &ldquo;출처를 알 수
-                없는 앱&rdquo; 허용이 필요합니다.
-              </p>
-              <code className="block break-all rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs">
+              <code className="block break-all rounded-lg border border-line bg-surface-2 px-3 py-2 font-mono text-xs" translate="no">
                 shasum -a 256 {apk.fileName}
               </code>
             </dd>
