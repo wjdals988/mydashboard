@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.11.29",
+    "updatedAt": "2026.11.30",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,16 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.16.0-dev",
+        "versionCode": 41,
+        "date": "2026.11.30",
+        "notes": [
+          "출발 버튼 근처에서 날씨 상세를 열고 하단 러닝 탭에서 실제 기록 상태를 확인합니다.",
+          "같은 코스에서 날짜별 평균 페이스와 직전 기록 대비 변화를 그래프로 봅니다.",
+          "당일 참가 파티를 다시 열고, 옷장 썸네일 표시와 위젯의 재개 아이콘 대비를 개선했습니다."
+        ]
+      },
       {
         "version": "0.15.0-dev",
         "versionCode": 40,
@@ -376,37 +386,37 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.15.0-dev/runmoni-0.15.0-dev.apk",
-      "fileName": "runmoni-0.15.0-dev.apk",
-      "version": "0.15.0-dev",
-      "versionCode": 40,
-      "size": "176,701,792 bytes",
-      "sha256": "f4e7d1d604e68c00b3775f143bd8f7c06785c03738590453f168aab90467282d",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.15.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.16.0-dev/runmoni-0.16.0-dev.apk",
+      "fileName": "runmoni-0.16.0-dev.apk",
+      "version": "0.16.0-dev",
+      "versionCode": 41,
+      "size": "176,734,616 bytes",
+      "sha256": "97905b759373fb769a06afd8eaa06aaeaebf8cf50cc980776b226a94695be696",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.16.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "API 29 에뮬레이터에서 검토용 기록으로 촬영한 출발 준비와 페이스 분석 화면입니다. 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/2026-11-29-runner-refinement",
+    "screenshotsNote": "API 29 에뮬레이터에서 검토용 기록과 날씨로 촬영한 홈과 코스 비교 화면입니다. 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/interface-polish-0.16",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.15.0-dev/preparation.png",
-        "alt": "Android 검토 화면 · 러닝 준비 · 위치 권한과 시작 버튼",
-        "caption": "러닝 준비 · 위치 권한과 시작 버튼",
-        "width": 360,
-        "height": 640
-      },
-      {
-        "src": "/reviews/runmoni/0.15.0-dev/pace.png",
-        "alt": "Android 검토 화면 · 러닝 결과 · 전체 경과와 전·후반 페이스",
-        "caption": "러닝 결과 · 전체 경과와 전·후반 페이스",
+        "src": "/reviews/runmoni/0.16.0-dev/home.png",
+        "alt": "Android 검토 화면 · 홈 · 출발 전 날씨 판단과 준비",
+        "caption": "홈 · 출발 전 날씨 판단과 준비",
         "width": 411,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.15.0-dev/odd-pace.png",
-        "alt": "Android 검토 화면 · 5km 러닝 · 처음과 마지막의 같은 거리 비교",
-        "caption": "5km 러닝 · 처음과 마지막의 같은 거리 비교",
-        "width": 411,
+        "src": "/reviews/runmoni/0.16.0-dev/pace.png",
+        "alt": "Android 검토 화면 · 러닝 결과 · 같은 코스 평균 페이스 추세",
+        "caption": "러닝 결과 · 같은 코스 평균 페이스 추세",
+        "width": 390,
+        "height": 640
+      },
+      {
+        "src": "/reviews/runmoni/0.16.0-dev/pace-dark.png",
+        "alt": "Android 검토 화면 · 다크 모드 · 같은 코스의 기록순 페이스",
+        "caption": "다크 모드 · 같은 코스의 기록순 페이스",
+        "width": 390,
         "height": 640
       }
     ]
