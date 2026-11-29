@@ -31,6 +31,17 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.15.0-dev",
+        "versionCode": 40,
+        "date": "2026.11.29",
+        "notes": [
+          "러닝 시간과 전체 경과를 나란히 보고 같은 길이의 기록된 앞뒤 구간을 비교합니다.",
+          "GPS 경로가 비슷한 같은 코스의 평균 페이스를 기록한 날짜순으로 살펴봅니다.",
+          "시작 버튼 옆에서 GPS와 권한을 확인하고 자주 쓰는 목표와 인터벌을 다시 불러옵니다.",
+          "일시정지 후 GPS가 꺼져도 넓은 위젯에서 해당 러닝을 종료하고 저장할 수 있습니다."
+        ]
+      },
+      {
         "version": "0.14.0-dev",
         "versionCode": 39,
         "date": "2026.11.29",
@@ -365,37 +376,37 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.14.0-dev/runmoni-0.14.0-dev.apk",
-      "fileName": "runmoni-0.14.0-dev.apk",
-      "version": "0.14.0-dev",
-      "versionCode": 39,
-      "size": "176,599,392 bytes",
-      "sha256": "ea286ade698403cc20d97728300d8a9c02d794046d99b6aa9dd804c2d8954a8f",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.14.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.15.0-dev/runmoni-0.15.0-dev.apk",
+      "fileName": "runmoni-0.15.0-dev.apk",
+      "version": "0.15.0-dev",
+      "versionCode": 40,
+      "size": "176,701,792 bytes",
+      "sha256": "f4e7d1d604e68c00b3775f143bd8f7c06785c03738590453f168aab90467282d",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.15.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "API 29 에뮬레이터에서 검토용 데이터로 야외 집중, 출발 전 날씨, 선택한 러닝 구간을 촬영했습니다. 공개 APK는 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/2026-11-29-five-design-review",
+    "screenshotsNote": "API 29 에뮬레이터에서 검토용 기록으로 촬영한 출발 준비와 페이스 분석 화면입니다. 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/2026-11-29-runner-refinement",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.14.0-dev/outdoor.png",
-        "alt": "실제 Android 앱 화면 · 야외 집중 · 인터벌과 GPS 상태",
-        "caption": "야외 집중 · 인터벌과 GPS 상태",
-        "width": 390,
+        "src": "/reviews/runmoni/0.15.0-dev/preparation.png",
+        "alt": "Android 검토 화면 · 러닝 준비 · 위치 권한과 시작 버튼",
+        "caption": "러닝 준비 · 위치 권한과 시작 버튼",
+        "width": 360,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.14.0-dev/home.png",
-        "alt": "실제 Android 앱 화면 · 홈 · 출발 조건과 러닝 준비",
-        "caption": "홈 · 출발 조건과 러닝 준비",
+        "src": "/reviews/runmoni/0.15.0-dev/pace.png",
+        "alt": "Android 검토 화면 · 러닝 결과 · 전체 경과와 전·후반 페이스",
+        "caption": "러닝 결과 · 전체 경과와 전·후반 페이스",
         "width": 411,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.14.0-dev/split.png",
-        "alt": "실제 Android 앱 화면 · 러닝 결과 · 선택한 1km 구간과 경로",
-        "caption": "러닝 결과 · 선택한 1km 구간과 경로",
-        "width": 360,
+        "src": "/reviews/runmoni/0.15.0-dev/odd-pace.png",
+        "alt": "Android 검토 화면 · 5km 러닝 · 처음과 마지막의 같은 거리 비교",
+        "caption": "5km 러닝 · 처음과 마지막의 같은 거리 비교",
+        "width": 411,
         "height": 640
       }
     ]
