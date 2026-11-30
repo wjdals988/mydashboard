@@ -31,6 +31,17 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.17.0-dev",
+        "versionCode": 42,
+        "date": "2026.11.30",
+        "notes": [
+          "최근 7일의 활동에서 하루를 선택하고, 기록 화면에서 원하는 날짜로 바로 이동합니다.",
+          "결과에서 기록된 1km 구간들의 페이스 차이를 확인하고 가장 빠른 구간과 느린 구간을 고릅니다.",
+          "야외 집중의 거리 화면에서 목표까지 남은 거리나 시간과 달성 여부를 확인합니다.",
+          "주변 러너 지도 위에서 내 위치 공유를 바로 끌 수 있습니다."
+        ]
+      },
+      {
         "version": "0.16.0-dev",
         "versionCode": 41,
         "date": "2026.11.30",
@@ -386,36 +397,36 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.16.0-dev/runmoni-0.16.0-dev.apk",
-      "fileName": "runmoni-0.16.0-dev.apk",
-      "version": "0.16.0-dev",
-      "versionCode": 41,
-      "size": "176,734,616 bytes",
-      "sha256": "97905b759373fb769a06afd8eaa06aaeaebf8cf50cc980776b226a94695be696",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.16.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.17.0-dev/runmoni-0.17.0-dev.apk",
+      "fileName": "runmoni-0.17.0-dev.apk",
+      "version": "0.17.0-dev",
+      "versionCode": 42,
+      "size": "176,816,536 bytes",
+      "sha256": "7f41c6e37a6722fabc46bca43a8474ce0cb5d7e06f95711575269b3d5c50d8d1",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.17.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "API 29 에뮬레이터에서 검토용 기록과 날씨로 촬영한 홈과 코스 비교 화면입니다. 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/interface-polish-0.16",
+    "screenshotsNote": "API 29 에뮬레이터에서 검토용 기록으로 촬영한 주간 활동과 구간 분석, 야외 목표 화면입니다. 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/runner-training-0.17",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.16.0-dev/home.png",
-        "alt": "Android 검토 화면 · 홈 · 출발 전 날씨 판단과 준비",
-        "caption": "홈 · 출발 전 날씨 판단과 준비",
-        "width": 411,
-        "height": 640
-      },
-      {
-        "src": "/reviews/runmoni/0.16.0-dev/pace.png",
-        "alt": "Android 검토 화면 · 러닝 결과 · 같은 코스 평균 페이스 추세",
-        "caption": "러닝 결과 · 같은 코스 평균 페이스 추세",
+        "src": "/reviews/runmoni/0.17.0-dev/week.png",
+        "alt": "Android 검토 화면 · 홈에서 날짜별 러닝 확인",
+        "caption": "홈에서 날짜별 러닝 확인",
         "width": 390,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.16.0-dev/pace-dark.png",
-        "alt": "Android 검토 화면 · 다크 모드 · 같은 코스의 기록순 페이스",
-        "caption": "다크 모드 · 같은 코스의 기록순 페이스",
+        "src": "/reviews/runmoni/0.17.0-dev/pace.png",
+        "alt": "Android 검토 화면 · 1km 구간 페이스 차이",
+        "caption": "1km 구간 페이스 차이",
+        "width": 390,
+        "height": 640
+      },
+      {
+        "src": "/reviews/runmoni/0.17.0-dev/goal.png",
+        "alt": "Android 검토 화면 · 야외 집중 화면에서 러닝 목표 확인",
+        "caption": "야외 집중 화면에서 러닝 목표 확인",
         "width": 390,
         "height": 640
       }
