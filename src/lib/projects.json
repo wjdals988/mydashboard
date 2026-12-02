@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.11.30",
+    "updatedAt": "2026.12.02",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,16 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.19.0-dev",
+        "versionCode": 44,
+        "date": "2026.12.02",
+        "notes": [
+          "거리·시간·평균 페이스와 미니미를 5초 미니미 완주 카드에 담습니다.",
+          "코스 드론뷰에서는 미니미가 측정된 러닝 경로를 따라가는 10초 영상을 만듭니다.",
+          "휴대폰에서 고른 영상의 구간을 최대 30초까지 골라 기록과 미니미를 더하고 무음 MP4로 저장하거나 공유합니다."
+        ]
+      },
       {
         "version": "0.18.0-dev",
         "versionCode": 43,
@@ -407,45 +417,45 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.18.0-dev/runmoni-0.18.0-dev.apk",
-      "fileName": "runmoni-0.18.0-dev.apk",
-      "version": "0.18.0-dev",
-      "versionCode": 43,
-      "size": "176,882,072 bytes",
-      "sha256": "18d87f02345087ce25448439a28cfc04c485d504515b0e702e3529339d308b7e",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.18.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.19.0-dev/runmoni-0.19.0-dev.apk",
+      "fileName": "runmoni-0.19.0-dev.apk",
+      "version": "0.19.0-dev",
+      "versionCode": 44,
+      "size": "177,111,448 bytes",
+      "sha256": "5de6d5c13118c6414478e8f18d405eaefdcf30ea83b6170a99cd54b1563c2ab7",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.19.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "API 29 에뮬레이터에 검토용 러닝 기록을 넣고 촬영한 앱 화면입니다. 휴대폰 실기기 검증 전 개발 프리뷰입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/run-tools-0.18",
+    "screenshotsNote": "API 29 에뮬레이터에서 만든 MP4의 실제 장면과 영상 만들기 화면입니다. 러닝 기록과 촬영 영상은 검토용 예시입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/run-videos-0.19",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.18.0-dev/checkpoints.png",
-        "alt": "Android 검토 화면 · 1km 구간별 페이스와 누적 러닝 시간",
-        "caption": "1km 구간별 페이스와 누적 러닝 시간",
+        "src": "/reviews/runmoni/0.19.0-dev/course.png",
+        "alt": "Android 검토 화면 · 기록된 GPS 경로를 일러스트 위에서 따라가는 코스 드론뷰",
+        "caption": "기록된 GPS 경로를 일러스트 위에서 따라가는 코스 드론뷰",
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "src": "/reviews/runmoni/0.19.0-dev/video-editor.png",
+        "alt": "Android 검토 화면 · 코스 드론뷰를 선택하고 경로 모양 포함을 확인하는 화면",
+        "caption": "코스 드론뷰를 선택하고 경로 모양 포함을 확인하는 화면",
         "width": 390,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.18.0-dev/finish.png",
-        "alt": "Android 검토 화면 · 거리와 러닝 시간을 확인하고 저장하는 종료 화면",
-        "caption": "거리와 러닝 시간을 확인하고 저장하는 종료 화면",
-        "width": 448,
-        "height": 284
+        "src": "/reviews/runmoni/0.19.0-dev/finish.png",
+        "alt": "Android 검토 화면 · 러닝 기록과 미니미를 담은 5초 완주 카드 영상의 한 장면",
+        "caption": "러닝 기록과 미니미를 담은 5초 완주 카드 영상의 한 장면",
+        "width": 720,
+        "height": 1280
       },
       {
-        "src": "/reviews/runmoni/0.18.0-dev/training-history.png",
-        "alt": "Android 검토 화면 · 목표 훈련을 선택한 러닝 기록 목록",
-        "caption": "목표 훈련을 선택한 러닝 기록 목록",
-        "width": 390,
-        "height": 640
-      },
-      {
-        "src": "/reviews/runmoni/0.18.0-dev/share-route.png",
-        "alt": "Android 검토 화면 · 공유 카드에 선택한 러닝 경로 윤곽",
-        "caption": "공유 카드에 선택한 러닝 경로 윤곽",
-        "width": 390,
-        "height": 640
+        "src": "/reviews/runmoni/0.19.0-dev/footage.png",
+        "alt": "Android 검토 화면 · 검토용 색상 영상에 거리·시간·페이스와 미니미를 더한 장면",
+        "caption": "검토용 색상 영상에 거리·시간·페이스와 미니미를 더한 장면",
+        "width": 720,
+        "height": 1280
       }
     ]
   },
