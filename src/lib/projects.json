@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.02",
+    "updatedAt": "2026.12.03",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,15 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.19.1-dev",
+        "versionCode": 45,
+        "date": "2026.12.03",
+        "notes": [
+          "러닝 트랙을 닮은 곡선과 코발트색 버튼을 적용하고 준비·러닝·일시정지를 글자와 도형으로 구분합니다.",
+          "작은 위젯은 러닝 시간과 조작을 먼저 보여주고 넓은 위젯은 거리도 함께 표시합니다. 위젯 선택기에서 새 배치를 미리 볼 수 있습니다."
+        ]
+      },
       {
         "version": "0.19.0-dev",
         "versionCode": 44,
@@ -417,45 +426,45 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.19.0-dev/runmoni-0.19.0-dev.apk",
-      "fileName": "runmoni-0.19.0-dev.apk",
-      "version": "0.19.0-dev",
-      "versionCode": 44,
-      "size": "177,111,448 bytes",
-      "sha256": "5de6d5c13118c6414478e8f18d405eaefdcf30ea83b6170a99cd54b1563c2ab7",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.19.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.19.1-dev/runmoni-0.19.1-dev.apk",
+      "fileName": "runmoni-0.19.1-dev.apk",
+      "version": "0.19.1-dev",
+      "versionCode": 45,
+      "size": "177,124,243 bytes",
+      "sha256": "4a46a37c8db3ae10d5c961cb463a882348c77c5e6a303f6d96a1c7b5aa0c31dd",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.19.1-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "API 29 에뮬레이터에서 만든 MP4의 실제 장면과 영상 만들기 화면입니다. 러닝 기록과 촬영 영상은 검토용 예시입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/run-videos-0.19",
+    "screenshotsNote": "Android 에뮬레이터에서 검토용 러닝 데이터를 사용해 촬영한 위젯 화면입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/widget-0.19.1",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.19.0-dev/course.png",
-        "alt": "Android 검토 화면 · 기록된 GPS 경로를 일러스트 위에서 따라가는 코스 드론뷰",
-        "caption": "기록된 GPS 경로를 일러스트 위에서 따라가는 코스 드론뷰",
-        "width": 720,
-        "height": 1280
+        "src": "/reviews/runmoni/0.19.1-dev/idle.png",
+        "alt": "Android 검토 화면 · 트랙과 ‘기본 러닝 시작’ 버튼이 보이는 대기 위젯",
+        "caption": "트랙과 ‘기본 러닝 시작’ 버튼이 보이는 대기 위젯",
+        "width": 128,
+        "height": 140
       },
       {
-        "src": "/reviews/runmoni/0.19.0-dev/video-editor.png",
-        "alt": "Android 검토 화면 · 코스 드론뷰를 선택하고 경로 모양 포함을 확인하는 화면",
-        "caption": "코스 드론뷰를 선택하고 경로 모양 포함을 확인하는 화면",
-        "width": 390,
-        "height": 640
+        "src": "/reviews/runmoni/0.19.1-dev/compact-active.png",
+        "alt": "Android 검토 화면 · 작은 위젯에 표시한 러닝 시간과 일시정지 버튼",
+        "caption": "작은 위젯에 표시한 러닝 시간과 일시정지 버튼",
+        "width": 128,
+        "height": 140
       },
       {
-        "src": "/reviews/runmoni/0.19.0-dev/finish.png",
-        "alt": "Android 검토 화면 · 러닝 기록과 미니미를 담은 5초 완주 카드 영상의 한 장면",
-        "caption": "러닝 기록과 미니미를 담은 5초 완주 카드 영상의 한 장면",
-        "width": 720,
-        "height": 1280
+        "src": "/reviews/runmoni/0.19.1-dev/wide.png",
+        "alt": "Android 검토 화면 · 시간·거리와 일시정지·종료 버튼이 보이는 넓은 위젯",
+        "caption": "시간·거리와 일시정지·종료 버튼이 보이는 넓은 위젯",
+        "width": 320,
+        "height": 128
       },
       {
-        "src": "/reviews/runmoni/0.19.0-dev/footage.png",
-        "alt": "Android 검토 화면 · 검토용 색상 영상에 거리·시간·페이스와 미니미를 더한 장면",
-        "caption": "검토용 색상 영상에 거리·시간·페이스와 미니미를 더한 장면",
-        "width": 720,
-        "height": 1280
+        "src": "/reviews/runmoni/0.19.1-dev/dark.png",
+        "alt": "Android 검토 화면 · 다크 모드에서 러닝 시간과 거리를 표시하는 위젯",
+        "caption": "다크 모드에서 러닝 시간과 거리를 표시하는 위젯",
+        "width": 320,
+        "height": 160
       }
     ]
   },
