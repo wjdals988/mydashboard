@@ -4,11 +4,11 @@
     "title": "런모니",
     "eyebrow": "Runmoni",
     "summary": "러닝을 기록하고 크루별 파티에 참가하는 Android 앱 개발 프리뷰.",
-    "description": "달린 기록과 나만의 미니미를 사진 한 장에 남기는 Android 러닝 앱입니다. 부위별 옷장과 전체 사진 공유, Google 요약 자동 백업을 제공합니다.",
+    "description": "달린 코스와 기록을 나만의 미니미와 함께 사진이나 영상으로 남기는 Android 러닝 앱입니다. 코스 드론뷰와 직접 촬영한 영상에서 투명도를 조절할 수 있습니다.",
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.03",
+    "updatedAt": "2026.12.14",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -20,9 +20,9 @@
       "Firestore"
     ],
     "highlights": [
-      "모자·세트의 도트 디테일과 메시 저지·리브 양말·패널 신발3종",
-      "전체 사진에 미니미와 기록을 배치하는 기본1:1 공유와3스타일",
-      "Google 연결 후 완료한 러닝 요약 자동 백업·오프라인 재시도"
+      "홈과 러닝 위젯에서 거리와 시간을 확인하고 러닝을 이어 가기",
+      "사진 위에 기록과 코스를 배치하고 각각의 투명도 조절하기",
+      "미니미가 코스를 따라 달리는 드론뷰와 직접 촬영한 영상으로 기록 공유하기"
     ],
     "nextSteps": [
       "휴대폰에서 기존 키 업데이트·Google 로그인·자동 백업 실제 동작 확인",
@@ -30,6 +30,16 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.21.0-dev",
+        "versionCode": 48,
+        "date": "2026.12.14",
+        "notes": [
+          "앱과 위젯을 흑백 중심으로 바꾸고 흑연색 배경에 흰 R을 담은 아이콘을 적용했어요.",
+          "사진 공유에서 기록과 코스 윤곽의 투명도를 각각 조절할 수 있어요.",
+          "코스 드론뷰의 경로와 직접 촬영 영상의 기록을 5% 단위로 투명하게 만들 수 있어요."
+        ]
+      },
       {
         "version": "0.20.0-dev",
         "versionCode": 47,
@@ -449,52 +459,38 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.20.0-dev/runmoni-0.20.0-dev.apk",
-      "fileName": "runmoni-0.20.0-dev.apk",
-      "version": "0.20.0-dev",
-      "versionCode": 47,
-      "size": "177,255,371 bytes",
-      "sha256": "b3e0a827cdea70a6ee6cf70b12365d83aab5441d0344ac1cb69d90841b6add79",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.20.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.21.0-dev/runmoni-0.21.0-dev.apk",
+      "fileName": "runmoni-0.21.0-dev.apk",
+      "version": "0.21.0-dev",
+      "versionCode": 48,
+      "size": "177,210,315 bytes",
+      "sha256": "077d89b5f5aa20e3eab1bf16f70358bbc7ce17329353097cc08b550b2a6d88ac",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.21.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "Android 에뮬레이터에서 검토용 기록으로 확인한 화면입니다. 촬영 미리보기는 Nesnad의 「Jogging near the Arakawa River, Tokyo」(CC BY 4.0) 일부에 미니미와 기록을 올린 예시입니다. 원본과 라이선스는 전체 검토 자료에서 확인할 수 있습니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/runner-experience-0.20",
+    "screenshotsNote": "Android 에뮬레이터에서 확인한 0.21.0 서명 앱의 홈과 테스트 기록을 사용한 영상 편집 화면입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/monochrome-share",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.20.0-dev/active-run.png",
-        "alt": "Android 검토 화면 · 진행 중인 러닝의 거리와 시간을 확인하고 기록 화면으로 돌아가는 홈",
-        "caption": "진행 중인 러닝의 거리와 시간을 확인하고 기록 화면으로 돌아가는 홈",
+        "src": "/reviews/runmoni/0.21.0-dev/home-signed-021.png",
+        "alt": "Android 검토 화면 · 새 R 아이콘과 러닝 준비 버튼이 있는 0.21.0 홈",
+        "caption": "새 R 아이콘과 러닝 준비 버튼이 있는 0.21.0 홈",
+        "width": 480,
+        "height": 854
+      },
+      {
+        "src": "/reviews/runmoni/0.21.0-dev/video-course-options-390.png",
+        "alt": "Android 검토 화면 · 지도 위에 표시할 코스의 투명도 조절",
+        "caption": "지도 위에 표시할 코스의 투명도 조절",
         "width": 390,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.20.0-dev/personal-records.png",
-        "alt": "Android 검토 화면 · 최장 거리와 가장 빠른 1km를 어느 날 달렸는지 보여주는 개인 기록",
-        "caption": "최장 거리와 가장 빠른 1km를 어느 날 달렸는지 보여주는 개인 기록",
+        "src": "/reviews/runmoni/0.21.0-dev/video-footage-options-390.png",
+        "alt": "Android 검토 화면 · 촬영 영상의 기록 투명도를 35%로 맞춘 편집 화면",
+        "caption": "촬영 영상의 기록 투명도를 35%로 맞춘 편집 화면",
         "width": 390,
         "height": 640
-      },
-      {
-        "src": "/reviews/runmoni/0.20.0-dev/footage-preview.png",
-        "alt": "Android 검토 화면 · 고른 촬영 장면 위에서 미니미와 기록의 위치를 확인하는 영상 편집기",
-        "caption": "고른 촬영 장면 위에서 미니미와 기록의 위치를 확인하는 영상 편집기",
-        "width": 390,
-        "height": 640
-      },
-      {
-        "src": "/reviews/runmoni/0.20.0-dev/crew-calendar.png",
-        "alt": "Android 검토 화면 · 참가한 모임 일정과 장소를 내 캘린더에 추가하는 크루 상세 화면",
-        "caption": "참가한 모임 일정과 장소를 내 캘린더에 추가하는 크루 상세 화면",
-        "width": 390,
-        "height": 640
-      },
-      {
-        "src": "/reviews/runmoni/0.20.0-dev/compact-closet.png",
-        "alt": "Android 검토 화면 · 작은 화면의 큰 글씨 옷장에서 상의 두 벌과 검색 옆 색상 팔레트를 함께 보는 모습",
-        "caption": "작은 화면의 큰 글씨 옷장에서 상의 두 벌과 검색 옆 색상 팔레트를 함께 보는 모습",
-        "width": 320,
-        "height": 520
       }
     ]
   },
