@@ -31,6 +31,16 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.24.0-dev",
+        "versionCode": 52,
+        "date": "2026.12.15",
+        "notes": [
+          "사계절과 바닷가를 포함한 러닝 세트 18종을 옷장에서 두 벌씩 비교하고 바로 입을 수 있어요.",
+          "액세서리에서 고글 7종을 골라 보세요. 옷을 바꿔도 고글은 그대로 유지돼요.",
+          "기존 보유 내역과 포인트는 그대로 보관돼요."
+        ]
+      },
+      {
         "version": "0.23.1-dev",
         "versionCode": 51,
         "date": "2026.12.15",
@@ -488,13 +498,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.23.1-dev/runmoni-0.23.1-dev.apk",
-      "fileName": "runmoni-0.23.1-dev.apk",
-      "version": "0.23.1-dev",
-      "versionCode": 51,
-      "size": "182,117,567 bytes",
-      "sha256": "27ecc6ec06b92f88cba31d76ff72b32dbee9af3c368a8d2338e801925cbc746f",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.23.1-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.0-dev/runmoni-0.24.0-dev.apk",
+      "fileName": "runmoni-0.24.0-dev.apk",
+      "version": "0.24.0-dev",
+      "versionCode": 52,
+      "size": "185,185,960 bytes",
+      "sha256": "c8cc09c014e0e03396d2e12217662de9484ec11fd0ce6abe920df6efba74c35a",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
