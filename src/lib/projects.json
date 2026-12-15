@@ -21,7 +21,7 @@
     ],
     "highlights": [
       "홈과 위젯에서 거리와 시간을 확인하고 러닝 이어 가기",
-      "기록과 경로를 선명하게 유지하면서 공유 배경의 투명도 조절하기",
+      "옷장에서 두 열로 착장을 비교하고 러닝복과 장비로 미니미 꾸미기",
       "내 미니미가 실제 코스를 따라 달리는 드론뷰를 초당 60프레임으로 저장하기"
     ],
     "nextSteps": [
@@ -30,6 +30,16 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.23.0-dev",
+        "versionCode": 50,
+        "date": "2026.12.15",
+        "notes": [
+          "옷장 왼쪽에서 부위를 고르고 오른쪽 두 열에서 아이템을 비교할 수 있어요.",
+          "달릴 때 팔꿈치와 무릎이 더 자연스럽게 이어지도록 다듬고 여성 미니미의 머리 위치와 옷의 실루엣을 조정했어요.",
+          "러닝복과 신발, 모자, 워치, 수분 조끼에 패널과 반사띠 등 디테일을 더했어요."
+        ]
+      },
       {
         "version": "0.22.0-dev",
         "versionCode": 49,
@@ -469,36 +479,36 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.22.0-dev/runmoni-0.22.0-dev.apk",
-      "fileName": "runmoni-0.22.0-dev.apk",
-      "version": "0.22.0-dev",
-      "versionCode": 49,
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.23.0-dev/runmoni-0.23.0-dev.apk",
+      "fileName": "runmoni-0.23.0-dev.apk",
+      "version": "0.23.0-dev",
+      "versionCode": 50,
       "size": "182,117,567 bytes",
-      "sha256": "38951fff4dd7d29f68f6cc84de0006378c6bf22255813e9fbfd965aba18a3d4c",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.22.0-dev",
+      "sha256": "e53f235b8a4c23a561139474f3a2744372efca39f29689a9680a1989b0a8e972",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.23.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "Android 10 에뮬레이터에서 이전 버전 위에 설치한 0.22.0 서명 앱의 홈과 테스트 기록으로 만든 공유 영상 예시입니다. 드론뷰 예시는 지도 대신 단색 배경을 사용했습니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/runner-sd",
+    "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/tree/main/docs/app-review/runner-tailoring",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.22.0-dev/home-signed-022.png",
-        "alt": "Android 검토 화면 · 업데이트 후 러닝 준비 화면",
-        "caption": "업데이트 후 러닝 준비 화면",
-        "width": 480,
-        "height": 854
+        "src": "/reviews/runmoni/0.23.0-dev/closet-rail-tops.png",
+        "alt": "런모니 · 두 열로 상의 비교하기",
+        "caption": "두 열로 상의 비교하기",
+        "width": 411,
+        "height": 640
+      },
+      {
+        "src": "/reviews/runmoni/0.23.0-dev/new-wardrobe.png",
+        "alt": "런모니 · 러닝복과 장비 착용 예시",
+        "caption": "러닝복과 장비 착용 예시",
+        "width": 1024,
+        "height": 768
       },
       {
         "src": "/reviews/runmoni/0.22.0-dev/video-card-5s-end.png",
         "alt": "Android 검토 화면 · 미니미와 함께 남기는 5초 완주 카드",
         "caption": "미니미와 함께 남기는 5초 완주 카드",
-        "width": 360,
-        "height": 640
-      },
-      {
-        "src": "/reviews/runmoni/0.22.0-dev/video-course-10s-tracking.png",
-        "alt": "Android 검토 화면 · 경로를 따라 달리는 미니미와 구간 진행률",
-        "caption": "경로를 따라 달리는 미니미와 구간 진행률",
         "width": 360,
         "height": 640
       }
