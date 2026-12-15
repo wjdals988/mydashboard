@@ -31,6 +31,15 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.23.1-dev",
+        "versionCode": 51,
+        "date": "2026.12.15",
+        "notes": [
+          "앱을 켜거나 다시 화면에 띄우면 새 버전을 확인해요. 업데이트가 있으면 상단 버전 옆에 빨간 점이 표시돼요.",
+          "30초 안에 반복되는 확인 요청은 건너뛰고, 연결이 끊겨도 이미 확인한 새 버전 안내는 유지해요."
+        ]
+      },
+      {
         "version": "0.23.0-dev",
         "versionCode": 50,
         "date": "2026.12.15",
@@ -479,13 +488,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.23.0-dev/runmoni-0.23.0-dev.apk",
-      "fileName": "runmoni-0.23.0-dev.apk",
-      "version": "0.23.0-dev",
-      "versionCode": 50,
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.23.1-dev/runmoni-0.23.1-dev.apk",
+      "fileName": "runmoni-0.23.1-dev.apk",
+      "version": "0.23.1-dev",
+      "versionCode": 51,
       "size": "182,117,567 bytes",
-      "sha256": "e53f235b8a4c23a561139474f3a2744372efca39f29689a9680a1989b0a8e972",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.23.0-dev",
+      "sha256": "27ecc6ec06b92f88cba31d76ff72b32dbee9af3c368a8d2338e801925cbc746f",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.23.1-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
