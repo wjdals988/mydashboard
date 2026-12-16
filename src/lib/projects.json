@@ -31,6 +31,15 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.24.4-dev",
+        "versionCode": 56,
+        "date": "2026.12.16",
+        "notes": [
+          "남녀 미니미의 러닝 고글 7종에 모델별 프레임과 미러 반사광을 새로 그렸어요.",
+          "라임 에어는 눈이 비치는 반투명 렌즈예요. 기존에 고른 고글은 같은 번호의 새 디자인으로 이어져요."
+        ]
+      },
+      {
         "version": "0.24.3-dev",
         "versionCode": 55,
         "date": "2026.12.16",
@@ -524,13 +533,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.3-dev/runmoni-0.24.3-dev.apk",
-      "fileName": "runmoni-0.24.3-dev.apk",
-      "version": "0.24.3-dev",
-      "versionCode": 55,
-      "size": "185,185,960 bytes",
-      "sha256": "76d05cff1d9e45e1d884822a2fabe1bb9e1af0e03fca3aa78a60d8ad3dee4b22",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.3-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.4-dev/runmoni-0.24.4-dev.apk",
+      "fileName": "runmoni-0.24.4-dev.apk",
+      "version": "0.24.4-dev",
+      "versionCode": 56,
+      "size": "185,366,737 bytes",
+      "sha256": "4903a280d331ae2cd9bb6cf03a11327a93ec8d2fbf861fc705ea34dfa6b09517",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.4-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
