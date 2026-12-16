@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.15",
+    "updatedAt": "2026.12.16",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,15 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.24.2-dev",
+        "versionCode": 54,
+        "date": "2026.12.16",
+        "notes": [
+          "18종의 옷에 원래 장식을 살리고, 달릴 때 양쪽 밑단이 각 다리를 따라 움직이도록 다듬었어요.",
+          "드론뷰는 지도를 선명하게 유지하고, 직접 촬영한 영상에서는 기록 뒤의 배경만 투명하게 조절할 수 있어요."
+        ]
+      },
       {
         "version": "0.24.1-dev",
         "versionCode": 53,
@@ -507,13 +516,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.1-dev/runmoni-0.24.1-dev.apk",
-      "fileName": "runmoni-0.24.1-dev.apk",
-      "version": "0.24.1-dev",
-      "versionCode": 53,
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.2-dev/runmoni-0.24.2-dev.apk",
+      "fileName": "runmoni-0.24.2-dev.apk",
+      "version": "0.24.2-dev",
+      "versionCode": 54,
       "size": "185,185,960 bytes",
-      "sha256": "6738584a3e0b0d344b44124e52a336368a58526c0a17fa0c96ea1e128ad3a904",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.1-dev",
+      "sha256": "481c4f0c7b412c72455f769c2419d233e7b571b7e020270742457d1a431a06fa",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.2-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
