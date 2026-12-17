@@ -31,6 +31,15 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.24.6-dev",
+        "versionCode": 58,
+        "date": "2026.12.17",
+        "notes": [
+          "옷장에 웨딩 러닝 세트가 생겼어요. 남자 미니미는 턱시도, 여자 미니미는 웨딩드레스를 입어요.",
+          "달리는 리듬에 맞춰 옷자락과 리본이 움직여요. 모자·밴드에서 기본 머리를 고르면 드레스에 꽃장식과 베일이 더해져요."
+        ]
+      },
+      {
         "version": "0.24.5-dev",
         "versionCode": 57,
         "date": "2026.12.17",
@@ -542,13 +551,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.5-dev/runmoni-0.24.5-dev.apk",
-      "fileName": "runmoni-0.24.5-dev.apk",
-      "version": "0.24.5-dev",
-      "versionCode": 57,
-      "size": "185,580,033 bytes",
-      "sha256": "3098f4db64878a07d2cb17aa26ace94a28af38d2cba7a1a4b90afab8b6e071dc",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.5-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.6-dev/runmoni-0.24.6-dev.apk",
+      "fileName": "runmoni-0.24.6-dev.apk",
+      "version": "0.24.6-dev",
+      "versionCode": 58,
+      "size": "186,035,436 bytes",
+      "sha256": "3a1ee3a122c3df37179fca7a48b42e4caf32acb671dac6aafd487df18f66d3c5",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.6-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
