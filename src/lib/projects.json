@@ -31,6 +31,17 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.24.8-dev",
+        "versionCode": 60,
+        "date": "2026.12.17",
+        "notes": [
+          "웨딩 러닝의 어깨가 목선과 이어지도록 턱시도와 드레스의 팔 움직임을 다듬었어요.",
+          "사진과 드론 영상에 코스를 담을 때 출발·도착과 자주 가는 장소 주변을 숨겨요. 기본 보호 반경은 200m예요.",
+          "저장 직후 위젯에서 결과를 바로 보고, 영상 만들기가 중단되면 편집 설정으로 다시 시도할 수 있어요.",
+          "GPS 없는 기록은 GPX 내보내기를 끄고, 오래된 공유용 GPX를 정리해요. 보안 라이브러리도 갱신했어요."
+        ]
+      },
+      {
         "version": "0.24.7-dev",
         "versionCode": 59,
         "date": "2026.12.17",
@@ -560,13 +571,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.7-dev/runmoni-0.24.7-dev.apk",
-      "fileName": "runmoni-0.24.7-dev.apk",
-      "version": "0.24.7-dev",
-      "versionCode": 59,
-      "size": "186,203,456 bytes",
-      "sha256": "962369019619e2a57746840b2c5f131c983cf48df7852c432db2ca359780fda8",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.7-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.8-dev/runmoni-0.24.8-dev.apk",
+      "fileName": "runmoni-0.24.8-dev.apk",
+      "version": "0.24.8-dev",
+      "versionCode": 60,
+      "size": "186,350,882 bytes",
+      "sha256": "ccf2cc021d6356bdfecc3d544289e3ea889a19f1e182235c5ee84cd2d81e5241",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.8-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
