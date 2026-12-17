@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.16",
+    "updatedAt": "2026.12.17",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,15 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.24.5-dev",
+        "versionCode": 57,
+        "date": "2026.12.17",
+        "notes": [
+          "옷장에 모자·밴드 탭이 생겼어요. 러닝 캡 2종과 헤어밴드 2종을 남녀 미니미에 씌워 보세요.",
+          "고글과 모자를 따로 고를 수 있어요. 기본 머리를 선택하면 고글은 그대로 유지돼요."
+        ]
+      },
       {
         "version": "0.24.4-dev",
         "versionCode": 56,
@@ -533,13 +542,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.4-dev/runmoni-0.24.4-dev.apk",
-      "fileName": "runmoni-0.24.4-dev.apk",
-      "version": "0.24.4-dev",
-      "versionCode": 56,
-      "size": "185,366,737 bytes",
-      "sha256": "4903a280d331ae2cd9bb6cf03a11327a93ec8d2fbf861fc705ea34dfa6b09517",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.4-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.5-dev/runmoni-0.24.5-dev.apk",
+      "fileName": "runmoni-0.24.5-dev.apk",
+      "version": "0.24.5-dev",
+      "versionCode": 57,
+      "size": "185,580,033 bytes",
+      "sha256": "3098f4db64878a07d2cb17aa26ace94a28af38d2cba7a1a4b90afab8b6e071dc",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.5-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
