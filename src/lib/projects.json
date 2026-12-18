@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.17",
+    "updatedAt": "2026.12.19",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,16 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.24.9-dev",
+        "versionCode": 61,
+        "date": "2026.12.19",
+        "notes": [
+          "웨딩 러닝에 먼저 적용한 어깨 움직임을 남녀 러닝 의상 18세트로 확대했어요.",
+          "팔을 앞뒤로 흔들 때 어깨와 옷이 자연스럽게 이어지도록 민소매의 테두리와 소매의 연결선을 다듬었어요.",
+          "기존 얼굴과 착용한 의상, 모자, 고글은 그대로 유지돼요."
+        ]
+      },
       {
         "version": "0.24.8-dev",
         "versionCode": 60,
@@ -571,13 +581,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.8-dev/runmoni-0.24.8-dev.apk",
-      "fileName": "runmoni-0.24.8-dev.apk",
-      "version": "0.24.8-dev",
-      "versionCode": 60,
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.9-dev/runmoni-0.24.9-dev.apk",
+      "fileName": "runmoni-0.24.9-dev.apk",
+      "version": "0.24.9-dev",
+      "versionCode": 61,
       "size": "186,350,882 bytes",
-      "sha256": "ccf2cc021d6356bdfecc3d544289e3ea889a19f1e182235c5ee84cd2d81e5241",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.8-dev",
+      "sha256": "575d65bf8d030583906d96cb7539a6ef3f2623dba60bfe42a51fc78077eaa4c7",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.9-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
