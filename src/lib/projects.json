@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.19",
+    "updatedAt": "2026.12.20",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,16 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.25.0-dev",
+        "versionCode": 62,
+        "date": "2026.12.20",
+        "notes": [
+          "달릴 때 팔 뒤로 옷의 빈 팔 구멍이 보이던 부분을 다듬었어요.",
+          "팔을 앞뒤로 흔들 때 민소매 테두리와 긴소매의 어깨선이 팔을 따라 움직여요.",
+          "네온 나이트와 아웃도어 트레일의 소매를 팔 윤곽에 맞췄어요."
+        ]
+      },
       {
         "version": "0.24.9-dev",
         "versionCode": 61,
@@ -581,13 +591,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.24.9-dev/runmoni-0.24.9-dev.apk",
-      "fileName": "runmoni-0.24.9-dev.apk",
-      "version": "0.24.9-dev",
-      "versionCode": 61,
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.25.0-dev/runmoni-0.25.0-dev.apk",
+      "fileName": "runmoni-0.25.0-dev.apk",
+      "version": "0.25.0-dev",
+      "versionCode": 62,
       "size": "186,350,882 bytes",
-      "sha256": "575d65bf8d030583906d96cb7539a6ef3f2623dba60bfe42a51fc78077eaa4c7",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.24.9-dev",
+      "sha256": "5fe77e28d808b4f13ab92dcdf81b1670c893868b726efeee1e457401ce67784a",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.25.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
