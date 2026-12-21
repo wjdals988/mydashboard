@@ -31,6 +31,17 @@
     ],
     "releaseNotes": [
       {
+        "version": "0.26.0-dev",
+        "versionCode": 64,
+        "date": "2026.12.21",
+        "notes": [
+          "러닝 탭에서 실내를 고르면 GPS 없이 시간을 재고 시간 목표와 인터벌을 사용할 수 있어요. 구간 알림은 러닝 화면을 열어 둔 동안만 제공돼요.",
+          "운동이 끝나면 러닝머신 화면을 촬영하거나 갤러리에서 선택하세요. 기기에서 사진을 읽어 시간과 거리 등을 채워요. 저장 전 단위와 소수점을 확인하세요.",
+          "앱을 켜지 않고 달렸어도 사진이나 직접 입력으로 기록을 추가할 수 있어요. 거리를 모르면 시간만 저장할 수 있어요.",
+          "기록 화면에서 실내·야외를 구분할 수 있어요. 실내 기록은 기기에만 저장되고 마일리지와 야외 최고 기록에서 제외돼요."
+        ]
+      },
+      {
         "version": "0.25.1-dev",
         "versionCode": 63,
         "date": "2026.12.21",
@@ -603,13 +614,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.25.1-dev/runmoni-0.25.1-dev.apk",
-      "fileName": "runmoni-0.25.1-dev.apk",
-      "version": "0.25.1-dev",
-      "versionCode": 63,
-      "size": "186,383,650 bytes",
-      "sha256": "84121acad17843d99a4c9a0e0788098df1e643e5123b20ea6cc1d4c44560cd54",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.25.1-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.26.0-dev/runmoni-0.26.0-dev.apk",
+      "fileName": "runmoni-0.26.0-dev.apk",
+      "version": "0.26.0-dev",
+      "versionCode": 64,
+      "size": "231,634,353 bytes",
+      "sha256": "c1395135ecab168190e071b3b37166ede300964a69bb4628e5a090e9ee193cce",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.26.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
