@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.20",
+    "updatedAt": "2026.12.21",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,18 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.25.1-dev",
+        "versionCode": 63,
+        "date": "2026.12.21",
+        "notes": [
+          "목표 거리와 시간을 눈금으로 조절하거나 숫자로 입력할 수 있어요. 자주 쓰는 값은 한 번에 설정할 수 있어요.",
+          "인터벌은 달리기와 회복의 비율, 세트 수와 총시간을 보며 조정할 수 있어요.",
+          "기록 화면에서 날짜와 훈련 유형을 고르고, 거리 그래프를 눌러 월별·일별 기록을 살펴볼 수 있어요.",
+          "공유에서 사진과 영상을 전환할 수 있어요. 기록과 미니미는 직접 끌거나 미세 조정할 수 있어요.",
+          "파티 일정, 체감 강도, 옷장과 음악 선택 화면의 버튼을 줄였어요."
+        ]
+      },
       {
         "version": "0.25.0-dev",
         "versionCode": 62,
@@ -591,13 +603,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.25.0-dev/runmoni-0.25.0-dev.apk",
-      "fileName": "runmoni-0.25.0-dev.apk",
-      "version": "0.25.0-dev",
-      "versionCode": 62,
-      "size": "186,350,882 bytes",
-      "sha256": "5fe77e28d808b4f13ab92dcdf81b1670c893868b726efeee1e457401ce67784a",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.25.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.25.1-dev/runmoni-0.25.1-dev.apk",
+      "fileName": "runmoni-0.25.1-dev.apk",
+      "version": "0.25.1-dev",
+      "versionCode": 63,
+      "size": "186,383,650 bytes",
+      "sha256": "84121acad17843d99a4c9a0e0788098df1e643e5123b20ea6cc1d4c44560cd54",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.25.1-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
