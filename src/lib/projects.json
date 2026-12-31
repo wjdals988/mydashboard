@@ -4,7 +4,7 @@
     "title": "런모니",
     "eyebrow": "Runmoni",
     "summary": "실내·야외 러닝을 기록하고 같은 코스의 지난 나와 비교해 보세요.",
-    "description": "오늘의 훈련부터 러닝화 누적 거리까지 관리하는 Android 러닝 앱입니다. 고스트 러너로 지난 기록과 구간별 차이를 비교하고, 미니미와 함께 달린 코스를 영상으로 남겨 보세요.",
+    "description": "오늘의 훈련을 고르고 달리는 동안 남은 거리와 회복 시간을 확인하세요. 완주 후에는 세트별 기록이나 같은 코스의 지난 기록을 비교하고 미니미와 함께 러닝 영상을 만들 수 있어요.",
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
@@ -20,10 +20,10 @@
       "Firestore"
     ],
     "highlights": [
-      "러닝머신 사진을 확대해 확인하고 저장한 실내 기록 수정하기",
-      "6주 훈련 플랜을 정하고 러닝화별 누적 거리 확인하기",
-      "같은 코스에서 지난 나와 비교하고 보호 반경을 적용해 영상으로 공유하기",
-      "Android 14 이상 지원 기기에서 Health Connect 러닝 가져오기"
+      "6주 훈련 일정을 옮기고 홈과 위젯에서 오늘 운동 시작하기",
+      "400m 세트별 페이스와 회복 시간 비교하기",
+      "러닝머신 사진과 워치 기록이 겹칠 때 원본을 보관하고 한 건만 집계하기",
+      "암호화한 운동 파일의 복원 범위를 확인하고 기기 옮기기"
     ],
     "nextSteps": [
       "실제 트랙과 도심에서 GPS 기록 비교",
@@ -31,6 +31,19 @@
       "워치 운동의 중복 처리와 사진 인식 정확도 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.34.0-dev",
+        "versionCode": 69,
+        "date": "2026.12.31",
+        "notes": [
+          "오늘의 훈련을 홈에서 확인하고 예정된 날짜를 옮길 수 있어요. 위젯마다 오늘 훈련과 자유 러닝 중 무엇을 시작할지 정해 보세요.",
+          "야외 집중 화면에 남은 거리와 회복 시간을 크게 표시해요. 터치 잠금과 수동 랩을 사용하고 보급 알림도 설정할 수 있어요.",
+          "완주 후 400m 세트별 기록을 비교하고 같은 훈련을 다시 준비하세요. 5km와 10km 개인 기록의 판정 이유도 확인할 수 있어요.",
+          "GPS 신호가 흔들릴 때의 거리 계산을 다듬었어요. 워치와 러닝머신 기록이 겹치면 비교해서 남길 기록을 선택하세요.",
+          "새 러닝화로 교체해도 지난 신발의 거리가 남아요. 촬영 영상 위에서 미니미와 숫자를 따로 움직일 수 있어요.",
+          "기기를 바꿀 때 비밀번호로 보호한 기록 파일을 만들고 복원할 내용을 미리 확인할 수 있어요. 비밀번호를 잊으면 파일을 복원할 수 없어요."
+        ]
+      },
       {
         "version": "0.33.2-dev",
         "versionCode": 68,
@@ -638,78 +651,85 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.33.2-dev/runmoni-0.33.2-dev.apk",
-      "fileName": "runmoni-0.33.2-dev.apk",
-      "version": "0.33.2-dev",
-      "versionCode": 68,
-      "size": "234,044,468 bytes",
-      "sha256": "93582c80418168c23b3348ad6a47eb8488a1ae71ffd684a5c0703de00f7866bf",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.33.2-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.34.0-dev/runmoni-0.34.0-dev.apk",
+      "fileName": "runmoni-0.34.0-dev.apk",
+      "version": "0.34.0-dev",
+      "versionCode": 69,
+      "size": "234,437,684 bytes",
+      "sha256": "072270eba546f3e2f918b7756a4e857995f3a8ae114c2b481b86c2db3af5ed51",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.34.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "Android 10 에뮬레이터에서 촬영했습니다. 홈과 실내 기록 수정은 0.33.2-dev, 그 외 화면은 0.33.1-dev입니다. 러닝 기록과 코스는 테스트 데이터이며, 고스트 러너는 지도 없이도 보이는 보호 경로 예시입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/blob/main/docs/ROADMAP_033.md",
+    "screenshotsNote": "0.34.0-dev Android 10 에뮬레이터 화면입니다. 기록과 코스는 테스트용이며 고스트 러너는 보호 반경이 적용된 경로를 표시합니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/blob/main/docs/ROADMAP_034.md",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.33.2-dev/home.png",
-        "alt": "런모니 · 주간 거리와 최근 러닝",
-        "caption": "주간 거리와 최근 러닝",
-        "width": 480,
-        "height": 854
-      },
-      {
-        "src": "/reviews/runmoni/0.33.2-dev/edit.png",
-        "alt": "런모니 · 실내 기록 수정과 예상 페이스",
-        "caption": "실내 기록 수정과 예상 페이스",
-        "width": 480,
-        "height": 854
-      },
-      {
-        "src": "/reviews/runmoni/0.33.2-dev/result.png",
-        "alt": "런모니 · 페이스 변화와 구간 분석",
-        "caption": "페이스 변화와 구간 분석",
+        "src": "/reviews/runmoni/0.34.0-dev/home.png",
+        "alt": "런모니 · 오늘의 훈련과 주간 거리",
+        "caption": "오늘의 훈련과 주간 거리",
         "width": 480,
         "height": 830
       },
       {
-        "src": "/reviews/runmoni/0.33.2-dev/ghost.png",
-        "alt": "런모니 · 지난 나와 고스트 러너 비교",
-        "caption": "지난 나와 고스트 러너 비교",
+        "src": "/reviews/runmoni/0.34.0-dev/live.png",
+        "alt": "런모니 · 세 번째 400m 구간에서 남은 거리",
+        "caption": "세 번째 400m 구간에서 남은 거리",
+        "width": 480,
+        "height": 407
+      },
+      {
+        "src": "/reviews/runmoni/0.34.0-dev/sets.png",
+        "alt": "런모니 · 세트별 기록과 회복 시간",
+        "caption": "세트별 기록과 회복 시간",
+        "width": 480,
+        "height": 500
+      },
+      {
+        "src": "/reviews/runmoni/0.34.0-dev/result.png",
+        "alt": "런모니 · 러닝 결과와 코스 저장",
+        "caption": "러닝 결과와 코스 저장",
         "width": 480,
         "height": 830
       },
       {
-        "src": "/reviews/runmoni/0.33.2-dev/indoor.png",
-        "alt": "런모니 · 실내 타이머와 사진 입력",
-        "caption": "실내 타이머와 사진 입력",
+        "src": "/reviews/runmoni/0.34.0-dev/ghost.png",
+        "alt": "런모니 · 지난 러닝과 거리별 시간 차이",
+        "caption": "지난 러닝과 거리별 시간 차이",
         "width": 480,
         "height": 830
       },
       {
-        "src": "/reviews/runmoni/0.33.2-dev/plan.png",
-        "alt": "런모니 · 5km 훈련 플랜",
-        "caption": "5km 훈련 플랜",
+        "src": "/reviews/runmoni/0.34.0-dev/plan.png",
+        "alt": "런모니 · 6주 훈련 계획",
+        "caption": "6주 훈련 계획",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.33.2-dev/weekly.png",
+        "src": "/reviews/runmoni/0.34.0-dev/weekly.png",
         "alt": "런모니 · 주간 리포트",
         "caption": "주간 리포트",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.33.2-dev/shoes.png",
+        "src": "/reviews/runmoni/0.34.0-dev/indoor.png",
+        "alt": "런모니 · 실내 타이머와 러닝머신 사진 입력",
+        "caption": "실내 타이머와 러닝머신 사진 입력",
+        "width": 480,
+        "height": 830
+      },
+      {
+        "src": "/reviews/runmoni/0.34.0-dev/shoes.png",
         "alt": "런모니 · 러닝화별 누적 거리",
         "caption": "러닝화별 누적 거리",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.33.2-dev/closet.png",
-        "alt": "런모니 · 미니미 의상과 즐겨찾기",
-        "caption": "미니미 의상과 즐겨찾기",
+        "src": "/reviews/runmoni/0.34.0-dev/closet.png",
+        "alt": "런모니 · 착장 비교와 즐겨찾기",
+        "caption": "착장 비교와 즐겨찾기",
         "width": 480,
         "height": 830
       }
