@@ -8,7 +8,7 @@
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
-    "updatedAt": "2026.12.21",
+    "updatedAt": "2026.12.31",
     "sourceUrl": "https://github.com/wjdals988/runmoni",
     "operatingSystem": "Android 10+",
     "tags": [
@@ -30,6 +30,17 @@
       "야외 GPS·화면 꺼짐·위젯/알림·제조사 절전 실기기 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.27.0-dev",
+        "versionCode": 65,
+        "date": "2026.12.31",
+        "notes": [
+          "옷장에 의상 18세트와 모자·밴드 10종, 고글 8종을 추가했어요. 달릴 때 어깨와 소매, 허리선이 자연스럽게 이어지도록 다듬었어요.",
+          "즐겨찾기로 자주 쓰는 아이템을 모으고 코디를 이 기기에 저장할 수 있어요. 랜덤 코디를 입어 보고 옷장에 들어올 때의 모습과 비교해 보세요.",
+          "러닝머신 사진에서 시간과 페이스, 평균 심박수를 구분하도록 개선했어요. 거리에 단위가 없을 때는 저장 전에 확인해 주세요.",
+          "실내 타이머를 위젯에서 다시 열 수 있어요. 앱 실행 중에 경과 시간을 주기적으로 저장해 재부팅 후 기록 복구를 도와요."
+        ]
+      },
       {
         "version": "0.26.0-dev",
         "versionCode": 64,
@@ -614,13 +625,13 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.26.0-dev/runmoni-0.26.0-dev.apk",
-      "fileName": "runmoni-0.26.0-dev.apk",
-      "version": "0.26.0-dev",
-      "versionCode": 64,
-      "size": "231,634,353 bytes",
-      "sha256": "c1395135ecab168190e071b3b37166ede300964a69bb4628e5a090e9ee193cce",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.26.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.27.0-dev/runmoni-0.27.0-dev.apk",
+      "fileName": "runmoni-0.27.0-dev.apk",
+      "version": "0.27.0-dev",
+      "versionCode": 65,
+      "size": "233,446,273 bytes",
+      "sha256": "b2e40fae7e3f9e70d31a16b16bffff713bef422aa423e2f28e56d31c52ded1ab",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.27.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
     "screenshotsNote": "Android 10 에뮬레이터에서 테스트 프로필로 촬영한 옷장과 남녀 기본·야간·트레일·레이스 착장입니다. 공유 카드 예시는 0.22.0 버전에서 만든 테스트 기록입니다.",
