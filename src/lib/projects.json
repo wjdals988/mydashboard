@@ -4,7 +4,7 @@
     "title": "런모니",
     "eyebrow": "Runmoni",
     "summary": "실내·야외 러닝을 기록하고 같은 코스의 지난 나와 비교해 보세요.",
-    "description": "목표 페이스와 인터벌을 정하고 직접 만든 코스를 따라 달려 보세요. 운동을 마치면 지도와 그래프에서 속도가 바뀐 구간을 짚어 볼 수 있어요.",
+    "description": "지난 훈련을 다시 준비하고, 야외에서는 위젯으로 바로 시작하세요. 인터벌을 마치면 달리기와 회복을 나눠 비교할 수 있어요.",
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
@@ -20,10 +20,10 @@
       "Firestore"
     ],
     "highlights": [
-      "거리와 시간을 섞는 인터벌과 구간별 페이스 안내",
-      "GPX 가져오기와 저장 코스 역방향 러닝",
-      "운동량·컨디션 기록과 홈 대시보드 편집",
-      "배번호와 동반자 꾸미기, 월간 결산 영상 공유"
+      "위젯으로 야외 러닝 시작과 일시정지·재개·저장",
+      "혼합 인터벌의 세트별 비교와 훈련 다시 준비",
+      "왕복 반환 예고와 목표 페이스 범위 안내",
+      "러닝머신 사진 보완과 미니미 전체 코디 저장"
     ],
     "nextSteps": [
       "실제 트랙과 도심에서 GPS 기록 비교",
@@ -31,6 +31,18 @@
       "워치 운동의 중복 처리와 사진 인식 정확도 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.37.0-dev",
+        "versionCode": 72,
+        "date": "2027.01.01",
+        "notes": [
+          "홈에서 지난 훈련을 다시 준비하고 손잡이를 끌어 카드 순서를 바꿀 수 있어요.",
+          "작은 위젯에서도 야외 러닝을 시작하고 일시정지·재개할 수 있어요. 종료 후 확인을 누르면 기록을 저장해요.",
+          "혼합 인터벌의 세트 기록, 반환 예고, 코스 방향과 구간 페이스를 확인하세요.",
+          "러닝머신 사진을 바꿀 때 입력값을 확인하고 파티 출발 전 위치 공개 설정을 확인하세요.",
+          "미니미의 스튜디오 아이템도 코디로 저장하세요."
+        ]
+      },
       {
         "version": "0.36.0-dev",
         "versionCode": 71,
@@ -677,62 +689,62 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.36.0-dev/runmoni-0.36.0-dev.apk",
-      "fileName": "runmoni-0.36.0-dev.apk",
-      "version": "0.36.0-dev",
-      "versionCode": 71,
-      "size": "235,129,964 bytes",
-      "sha256": "829cdcf072713937b2f156bc33d19166fd22e765f827dd9d0ba4d3559f81f345",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.36.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.37.0-dev/runmoni-0.37.0-dev.apk",
+      "fileName": "runmoni-0.37.0-dev.apk",
+      "version": "0.37.0-dev",
+      "versionCode": 72,
+      "size": "235,298,068 bytes",
+      "sha256": "f32fde2a622c5acbd13a6c7ba2a8ca3816958fa655f7e6a797a00364c0c7d117",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.37.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "Android 10 에뮬레이터의 0.36.0-dev 화면입니다. 운동과 위치는 테스트용 데이터입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/blob/main/docs/ROADMAP_036.md",
+    "screenshotsNote": "Android 10 에뮬레이터의 0.37.0-dev 화면입니다. 운동과 위치는 테스트용 데이터입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/blob/main/docs/ROADMAP_037.md",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.36.0-dev/coach-interval.png",
+        "src": "/reviews/runmoni/0.37.0-dev/coach-interval.png",
         "alt": "런모니 · 거리와 시간을 조합한 혼합 인터벌",
         "caption": "거리와 시간을 조합한 혼합 인터벌",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.36.0-dev/course-preview.png",
+        "src": "/reviews/runmoni/0.37.0-dev/course-preview.png",
         "alt": "런모니 · 저장한 코스의 역방향 미리보기",
         "caption": "저장한 코스의 역방향 미리보기",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.36.0-dev/turn-preview.png",
+        "src": "/reviews/runmoni/0.37.0-dev/turn-preview.png",
         "alt": "런모니 · 반환 지점 100 m 전",
         "caption": "반환 지점 100 m 전",
         "width": 360,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.36.0-dev/run-result-equal-halves-411-fixture.png",
+        "src": "/reviews/runmoni/0.37.0-dev/run-result-equal-halves-411-fixture.png",
         "alt": "런모니 · 러닝 리듬과 전후반 페이스 비교",
         "caption": "러닝 리듬과 전후반 페이스 비교",
         "width": 411,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.36.0-dev/dashboard-edit.png",
+        "src": "/reviews/runmoni/0.37.0-dev/dashboard-edit.png",
         "alt": "런모니 · 홈 항목과 순서 편집",
         "caption": "홈 항목과 순서 편집",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.36.0-dev/runner-studio.png",
+        "src": "/reviews/runmoni/0.37.0-dev/runner-studio.png",
         "alt": "런모니 · 미니미 스튜디오와 동반자",
         "caption": "미니미 스튜디오와 동반자",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.36.0-dev/turn-back.png",
+        "src": "/reviews/runmoni/0.37.0-dev/turn-back.png",
         "alt": "런모니 · 반환 후 출발점까지 남은 거리",
         "caption": "반환 후 출발점까지 남은 거리",
         "width": 360,
