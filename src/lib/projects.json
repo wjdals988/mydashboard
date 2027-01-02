@@ -4,7 +4,7 @@
     "title": "런모니",
     "eyebrow": "Runmoni",
     "summary": "실내·야외 러닝을 기록하고 같은 코스의 지난 나와 비교해 보세요.",
-    "description": "목표 기록에 맞춰 구간별 통과 시간을 계획하세요. 달리는 동안 남은 구간의 페이스를 보고 훈련을 마치면 이전 세트 기록과 비교할 수 있어요.",
+    "description": "내 미니미의 옷과 움직임을 고르고 5 km와 10 km 최고 기록에 도전하세요. 대회 목표를 설정하고 달린 뒤에는 페이스와 보급 기록을 돌아볼 수 있어요.",
     "status": "building",
     "statusLabel": "실기기 검증 전",
     "year": "2026",
@@ -20,10 +20,10 @@
       "Firestore"
     ],
     "highlights": [
-      "목표 통과표와 남은 거리의 평균 목표 페이스",
-      "혼합 인터벌 세트 비교와 빠른 구간 공유",
-      "단골 훈련 위젯과 6주 요일 반복",
-      "물과 간식 알림, 집결지 복사와 실내 기록 미리보기"
+      "미니미 체형과 피팅 비교, 의상과 기록 달성 컬렉션",
+      "개인 기록 도전과 대회 D-Day",
+      "집중 화면 맞춤 설정과 위젯 목표 진행률",
+      "페이스 유지율, 보급 이력과 GPS 기록 품질"
     ],
     "nextSteps": [
       "실제 트랙과 도심에서 GPS 기록 비교",
@@ -31,6 +31,18 @@
       "워치 운동의 중복 처리와 사진 인식 정확도 확인"
     ],
     "releaseNotes": [
+      {
+        "version": "0.39.0-dev",
+        "versionCode": 74,
+        "date": "2027.01.02",
+        "notes": [
+          "미니미의 어깨와 팔, 옷자락과 착지 동작을 다듬었어요. 옷장에서 체형과 헤어, 장비, 의상 색을 고르고 움직임을 비교하세요.",
+          "신규 러닝 의상 8세트와 기존 러닝 기록도 인정하는 달성 아이템을 만나 보세요.",
+          "훈련 플랜에 대회 날짜와 목표를 저장하고 5 km·10 km 최고 기록에 도전하세요. 미니미의 비교 위치는 구간 기록으로 추정해요.",
+          "러닝 코치에서 집중 화면의 큰 숫자와 표시 순서를 정하고 혼합 인터벌 구성을 미리 확인하세요. 넓은 위젯에는 목표 진행률과 남은 양이 표시돼요.",
+          "러닝 결과에서 보급과 페이스, 코스 기록, GPS 상태와 컨디션을 돌아보고 완주와 개인 기록을 공유하세요."
+        ]
+      },
       {
         "version": "0.38.0-dev",
         "versionCode": 73,
@@ -702,76 +714,83 @@
     "accent": "#2d8a68",
     "icon": "footprints",
     "apk": {
-      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.38.0-dev/runmoni-0.38.0-dev.apk",
-      "fileName": "runmoni-0.38.0-dev.apk",
-      "version": "0.38.0-dev",
-      "versionCode": 73,
-      "size": "235,445,580 bytes",
-      "sha256": "f16bc5e9878c176c48b69f7a49246db4ad76037ec964c05cb1540c3ab91d41a5",
-      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.38.0-dev",
+      "url": "https://github.com/wjdals988/runmoni/releases/download/v0.39.0-dev/runmoni-0.39.0-dev.apk",
+      "fileName": "runmoni-0.39.0-dev.apk",
+      "version": "0.39.0-dev",
+      "versionCode": 74,
+      "size": "235,642,188 bytes",
+      "sha256": "40045035d8c5fd1aa3a5152e771cef0a62fd393d49abfae172a35574921c5a76",
+      "releaseUrl": "https://github.com/wjdals988/runmoni/releases/tag/v0.39.0-dev",
       "label": "실기기 검증 전 개발 프리뷰 APK"
     },
-    "screenshotsNote": "Android 10 에뮬레이터의 0.38.0-dev 화면입니다. 운동과 위치는 테스트용 데이터입니다.",
-    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/blob/main/docs/ROADMAP_038.md",
+    "screenshotsNote": "Android 10 에뮬레이터의 0.39.0-dev 화면입니다. 운동과 위치는 테스트용 데이터입니다.",
+    "screenshotsReviewUrl": "https://github.com/wjdals988/runmoni/blob/main/docs/ROADMAP_039.md",
     "screenshots": [
       {
-        "src": "/reviews/runmoni/0.38.0-dev/finish-table.png",
+        "src": "/reviews/runmoni/0.39.0-dev/run-debrief.png",
+        "alt": "런모니 · 목표 페이스와 보급 기록",
+        "caption": "목표 페이스와 보급 기록",
+        "width": 480,
+        "height": 713
+      },
+      {
+        "src": "/reviews/runmoni/0.39.0-dev/finish-table.png",
         "alt": "런모니 · 5 km 목표 통과표",
         "caption": "5 km 목표 통과표",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/result-mixed-comparison.png",
+        "src": "/reviews/runmoni/0.39.0-dev/result-mixed-comparison.png",
         "alt": "런모니 · 같은 인터벌의 세트 기록 비교",
         "caption": "같은 인터벌의 세트 기록 비교",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/coach-interval.png",
+        "src": "/reviews/runmoni/0.39.0-dev/coach-interval.png",
         "alt": "런모니 · 거리와 시간을 조합한 혼합 인터벌",
         "caption": "거리와 시간을 조합한 혼합 인터벌",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/course-preview.png",
+        "src": "/reviews/runmoni/0.39.0-dev/course-preview.png",
         "alt": "런모니 · 저장한 코스의 역방향 미리보기",
         "caption": "저장한 코스의 역방향 미리보기",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/turn-preview.png",
+        "src": "/reviews/runmoni/0.39.0-dev/turn-preview.png",
         "alt": "런모니 · 반환 지점 100 m 전",
         "caption": "반환 지점 100 m 전",
         "width": 360,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/run-result-equal-halves-411-fixture.png",
+        "src": "/reviews/runmoni/0.39.0-dev/run-result-equal-halves-411-fixture.png",
         "alt": "런모니 · 러닝 리듬과 전후반 페이스 비교",
         "caption": "러닝 리듬과 전후반 페이스 비교",
         "width": 411,
         "height": 640
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/dashboard-edit.png",
+        "src": "/reviews/runmoni/0.39.0-dev/dashboard-edit.png",
         "alt": "런모니 · 홈 항목과 순서 편집",
         "caption": "홈 항목과 순서 편집",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/runner-studio.png",
+        "src": "/reviews/runmoni/0.39.0-dev/runner-studio.png",
         "alt": "런모니 · 미니미 스튜디오와 동반자",
         "caption": "미니미 스튜디오와 동반자",
         "width": 480,
         "height": 854
       },
       {
-        "src": "/reviews/runmoni/0.38.0-dev/turn-back.png",
+        "src": "/reviews/runmoni/0.39.0-dev/turn-back.png",
         "alt": "런모니 · 반환 후 출발점까지 남은 거리",
         "caption": "반환 후 출발점까지 남은 거리",
         "width": 360,
